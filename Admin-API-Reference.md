@@ -42,7 +42,7 @@ Example response:
   {
     "Guid": "be6e1db8-cb95-4a15-a836-dcd0092b34a0",
     "Request": {
-      "Url": {
+      "Path": {
         "Matchers": [
           {
             "Name": "WildcardMatcher",
@@ -85,7 +85,7 @@ Example response:
   {
     "Guid": "90356dba-b36c-469a-a17e-669cd84f1f05",
     "Request": {
-      "Url": {
+      "Path": {
         "Matchers": [
           {
             "Name": "WildcardMatcher",
