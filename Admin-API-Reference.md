@@ -197,7 +197,7 @@ Example request
   },
   "Response": {
     "StatusCode": 205,
-    "Body": "{\"msg\": \"Hello world?\"",
+    "BodyAsJson": { "msg": "Hello world!!" },
     "UseTransformer": true,
     "Headers": {
       "Transformed-Postman-Token": "token is {{request.headers.Postman-Token}}",
