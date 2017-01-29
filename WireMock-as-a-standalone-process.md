@@ -1,0 +1,60 @@
+##WireMock as a standalone process
+This is quite straight forward to launch a mock server within a console application.
+
+```c#
+static void Main(string[] args)
+{
+    int port;
+    if (args.Length == 0 || !int.TryParse(args[0], out port))
+        port = 8080;
+
+    var server = FluentMockServer.Start(port);
+    Console.WriteLine("FluentMockServer running at {0}", server.Port);
+
+    server
+        .Given(Request.Create().WithUrl(u => u.Contains("x")).UsingGet())
+        .RespondWith(Response.Create()
+            .WithStatusCode(200)
+            .WithHeader("Content-Type", "application/json")
+            .WithBody(@"{ ""result"": ""/x with FUNC 200""}"));
+
+    server
+        .Given(Request.Create().WithUrl("/*").UsingGet())
+        .RespondWith(Response.Create()
+            .WithStatusCode(200)
+            .WithHeader("Content-Type", "application/json")
+            .WithBody(@"{ ""msg"": ""Hello world!""}")
+        );
+
+    server
+        .Given(Request.Create().WithUrl("/data").UsingPost().WithBody(b => b.Contains("e")))
+        .RespondWith(Response.Create()
+            .WithStatusCode(201)
+            .WithHeader("Content-Type", "application/json")
+            .WithBody(@"{ ""result"": ""data posted with FUNC 201""}"));
+
+    server
+        .Given(Request.Create().WithUrl("/data").UsingPost())
+        .RespondWith(Response.Create()
+            .WithStatusCode(201)
+            .WithHeader("Content-Type", "application/json")
+            .WithBody(@"{ ""result"": ""data posted with 201""}"));
+
+    server
+        .Given(Request.Create().WithUrl("/data").UsingDelete())
+        .RespondWith(Response.Create()
+            .WithStatusCode(200)
+            .WithHeader("Content-Type", "application/json")
+            .WithBody(@"{ ""result"": ""data deleted with 200""}"));
+
+    Console.WriteLine("Press any key to stop the server");
+    Console.ReadKey();
+
+    Console.WriteLine("Displaying all requests");
+    var allRequests = server.RequestLogs;
+    Console.WriteLine(JsonConvert.SerializeObject(allRequests, Formatting.Indented));
+
+    Console.WriteLine("Press any key to quit");
+    Console.ReadKey();
+}
+```
