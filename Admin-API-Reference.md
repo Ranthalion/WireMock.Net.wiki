@@ -18,13 +18,14 @@ The mappings defined in the mock service.
 
 ### /__admin/requests
 Logged requests and responses received by the mock service.
-* `GET /__admin/requests` --> Get received requests
-* `GET /__admin/requests/{requestId}` --> TODO
-* `POST /__admin/requests/reset` --> TODO
-* `POST /__admin/requests/count` --> TODO
-* `POST /__admin/requests/find` --> TODO
-* `GET /__admin/requests/unmatched` --> TODO
-* `GET /__admin/requests/unmatched/near-misses` --> TODO
+* `GET    /__admin/requests` --> Get received requests
+* `DELETE /__admin/requests` --> Delete all received requests
+* `GET    /__admin/requests/{requestId}` --> TODO
+* `POST   /__admin/requests/reset` --> TODO
+* `POST   /__admin/requests/count` --> TODO
+* `POST   /__admin/requests/find` --> TODO
+* `GET    /__admin/requests/unmatched` --> TODO
+* `GET    /__admin/requests/unmatched/near-misses` --> TODO
 
 ## /__admin/mappings
 The mappings defined in the mock service.
@@ -212,7 +213,13 @@ Delete a single stub mapping.
 
 ## /__admin/requests
 Logged requests and responses received by the mock service.
-### `GET /__admin/requests` --> Get received requests
+# `GET /__admin/requests`
+Get received requests
+
+# `DELETE /__admin/requests`
+Delete all received requests
+
+
 ### `GET /__admin/requests/{requestId}` --> TODO
 ### `POST /__admin/requests/reset` --> TODO
 ### `POST /__admin/requests/count` --> TODO
