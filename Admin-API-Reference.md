@@ -27,7 +27,10 @@ Logged requests and responses received by the mock service.
 * `GET    /__admin/requests/unmatched` --> TODO
 * `GET    /__admin/requests/unmatched/near-misses` --> TODO
 
-For some example requests, see this [PostMan Collection](https://www.getpostman.com/collections/b69dcea7ec19473bff1e)
+
+***
+For some **example requests**, see this [PostMan Collection](https://www.getpostman.com/collections/b69dcea7ec19473bff1e)
+***
 
 ## /__admin/mappings
 The mappings defined in the mock service.
