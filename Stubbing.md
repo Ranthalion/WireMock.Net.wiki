@@ -44,12 +44,12 @@ server
 ## Request Matching
 WireMock supports matching of requests to stubs and verification queries using the following attributes:
 
-* URL
+* Path/URL
 * HTTP Method
 * Query parameters
 * Headers
 * Cookies
-* Request body
+* Request Body
 
 
 ### JSON Path
@@ -97,6 +97,35 @@ Will match xml below:
   <todo-item id='a2'>def</todo-item>
   <todo-item id='a3'>xyz</todo-item>
 </todo-list>
+```
+
+### Regular Expression Matching
+The RegexMatcher can be used to match using a regular expression.
+
+```csharp
+// todo example
+```
+
+### Similarity Metric Matching
+SimMetrics.Net is used is a Similarity Metric Library, e.g. from edit distance's (Levenshtein, Gotoh, Jaro etc) to other metrics, (e.g Soundex, Chapman).
+
+```csharp
+// todo example
+```
+
+### WildcardMatching
+WildcardMatching is mostly used for Path and Url matching. This matcher allows a ? for a single character and * for any characters.
+
+```csharp
+var server = FluentMockServer.Start();
+server
+  .Given(Request.Create().WithPath("/some*").UsingGet())
+  .RespondWith(Response.Create().WithBody("Hello"));
+```
+
+```
+// matching
+Url like /somebody and /someting
 ```
 
 ## Response Templating
