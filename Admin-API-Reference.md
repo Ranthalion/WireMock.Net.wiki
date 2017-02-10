@@ -173,7 +173,7 @@ Example request:
 
 _Note_ : It's also possible to pre-load Mappings. This can be done by putting a file named `{guid}.json` in the `__admin\mapping` directory.
 
-Example : "11111110-a633-40e8-a244-5cb80bc0ab66.json"
+Example : `11111110-a633-40e8-a244-5cb80bc0ab66.json`
 ```json
 {
     "Request": {
