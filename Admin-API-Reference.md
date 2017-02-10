@@ -7,7 +7,7 @@ var server = FluentMockServer.StartWithAdminInterface();
 ```
 
 The following interfaces are supported:
-### /__admin/mappings
+## /__admin/mappings
 The mappings defined in the mock service.
 * `GET    /__admin/mappings` --> Gets all defined mappings
 * `POST   /__admin/mappings` --> Create a new stub mapping
@@ -16,7 +16,7 @@ The mappings defined in the mock service.
 * `PUT    /__admin/mappings/{guid}` --> Update a stub mapping
 * `DELETE /__admin/mappings/{guid}` --> Delete a single stub mapping
 
-### /__admin/requests
+## /__admin/requests
 Logged requests and responses received by the mock service.
 * `GET    /__admin/requests` --> Get received requests
 * `DELETE /__admin/requests` --> Delete all received requests
@@ -26,7 +26,6 @@ Logged requests and responses received by the mock service.
 * `POST   /__admin/requests/find` --> TODO
 * `GET    /__admin/requests/unmatched` --> TODO
 * `GET    /__admin/requests/unmatched/near-misses` --> TODO
-
 
 ***
 For some **example requests**, see this [PostMan Collection](https://www.getpostman.com/collections/b69dcea7ec19473bff1e)
@@ -124,7 +123,7 @@ Example response:
 ]
 ```
 
-## `POST   /__admin/mappings`
+### `POST   /__admin/mappings`
 Create a new stub mapping
 
 Example request:
@@ -172,13 +171,13 @@ Example request:
   }
 ```
 
-## `DELETE /__admin/mappings`
+### `DELETE /__admin/mappings`
 Delete all stub mappings.
 
-## `GET    /__admin/mappings/{guid}`
+### `GET    /__admin/mappings/{guid}`
 Get a single stub mapping
 
-## `PUT    /__admin/mappings/{guid}`
+### `PUT    /__admin/mappings/{guid}`
 Update a single stub mapping
 
 Example request
@@ -213,25 +212,25 @@ Example request
 }
 ```
 
-## `DELETE /__admin/mappings/{guid}`
+### `DELETE /__admin/mappings/{guid}`
 Delete a single stub mapping.
 
 ## /__admin/requests
 Logged requests and responses received by the mock service.
 
-## `GET /__admin/requests`
+### `GET /__admin/requests`
 Get received requests
 
-## `DELETE /__admin/requests`
+### `DELETE /__admin/requests`
 Delete all received requests
 
-## `GET /__admin/requests/{guid}`
+### `GET /__admin/requests/{guid}`
 Get a single request.
 
 
 
-### `POST /__admin/requests/reset` --> TODO
-### `POST /__admin/requests/count` --> TODO
-### `POST /__admin/requests/find` --> TODO
-### `GET /__admin/requests/unmatched` --> TODO
-### `GET /__admin/requests/unmatched/near-misses` --> TODO
+#### `POST /__admin/requests/reset` --> TODO
+#### `POST /__admin/requests/count` --> TODO
+#### `POST /__admin/requests/find` --> TODO
+#### `GET /__admin/requests/unmatched` --> TODO
+#### `GET /__admin/requests/unmatched/near-misses` --> TODO
