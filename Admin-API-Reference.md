@@ -258,8 +258,6 @@ Delete all received requests
 Get a single request.
 
 
-
-#### `POST /__admin/requests/reset` --> TODO
 #### `POST /__admin/requests/count` --> TODO
 #### `POST /__admin/requests/find` --> TODO
 #### `GET /__admin/requests/unmatched` --> TODO
