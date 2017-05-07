@@ -1,9 +1,4 @@
-# Proxying
-
-WireMock.NET has the ability to selectively proxy requests through to other hosts. This supports a proxy/intercept setup where requests are by default proxied to another (possibly real, live) service, but where specific stubs are configured these are returned in place of the remote service’s response. Responses that the live service can’t be forced to generate on demand can thus be injected for testing.
-
-## Proxy stub mappings
-
+# Proxy stub mappings
 Proxy responses are defined in exactly the same manner as stubs, meaning that the same request matching criteria can be used.
 
 The following code will proxy all GET requests made to http://<host>:<port>/other/service/.* to http://otherservice.com/approot, e.g. when running WireMock.NET locally a request to http://localhost:9000/other/service/doc/123 would be forwarded to http://otherservice.com/approot/other/service/doc/123.
@@ -11,37 +6,67 @@ The following code will proxy all GET requests made to http://<host>:<port>/othe
 ```csharp
 server
   .Given(
-    Request.Create().WithPath("/other/service")
+    Request.Create()
+      .WithPath("/other/service")
   )
   .RespondWith(
     Response.Create()
-      .ProxyFrom("http://otherhost.com/approot")
+      .WithProxy("http://otherhost.com/approot")
   );
 ```
 
 The JSON equivalent would be:
-
+```js
 {
-    "request": {
-        "method": "GET",
-        "urlPattern": "/other/service/.*"
+    "Request": {
+      "Path": {
+        "Matchers": [
+          {
+            "Name": "WildcardMatcher",
+            "Pattern": "/google"
+          }
+        ]
+      },
+      "Methods": [
+        "get"
+      ]
     },
-    "response": {
-        "proxyBaseUrl" : "http://otherhost.com/approot"
+    "Response": {
+      "UseTransformer": false,
+      "ProxyUrl": "http://www.google.com"
     }
 }
+```
 
 Proxy/intercept
 
 The proxy/intercept pattern described above is achieved by adding a low priority proxy mapping with a broad URL match and any number of higher priority stub mappings e.g.
 
+```csharp
 // Low priority catch-all proxies to otherhost.com by default
-stubFor(get(urlMatching(".*")).atPriority(10)
-        .willReturn(aResponse().proxiedFrom("http://otherhost.com")));
+server
+  .Given(
+    Request.Create()
+      .WithPath("/*")
+      .AtPriority(10)
+  )
+  .RespondWith(
+    Response.Create()
+      .WithProxy("http://otherhost.com")
+  );
 
-
-// High priority stub will send a Service Unavailable response
-// if the specified URL is requested
-stubFor(get(urlEqualTo("/api/override/123")).atPriority(1)
-        .willReturn(aResponse().withStatus(503)));            
+// High priority stub will send a Service Unavailable response if the specified URL is requested:
+server
+  .Given(
+    Request.Create()
+      .WithPath("/api/override/123")
+      .AtPriority(1)
+  )
+  .RespondWith(
+    Response.Create()
+      .WithStatusCode(503)
+      .WithBody("ERROR")
+  );
+```
+          
 
