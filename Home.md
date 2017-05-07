@@ -1,9 +1,13 @@
 # Welcome to the WireMock.Net wiki
 
 ## Stubbing & Request Matching
-A core feature of WireMock is the ability to return canned HTTP responses for requests matching criteria, see [Wiki : Stubbing](https://github.com/StefH/WireMock.Net/wiki/Stubbing-and-Request-Matching).
+A core feature of WireMock is the ability to return canned HTTP responses for requests matching criteria, see [Wiki : Stubbing & Request Matching](https://github.com/StefH/WireMock.Net/wiki/Stubbing-and-Request-Matching).
 
-## Using WireMock in UnitTest framework
+## Proxying
+WireMock.Net has the ability to selectively proxy requests through to other hosts. This supports a proxy/intercept setup where requests are by default proxied to another (possibly real, live) service, but where specific stubs are configured these are returned in place of the remote service’s response. Responses that the live service can’t be forced to generate on demand can thus be injected for testing.
+[Wiki : Proxying](https://github.com/StefH/WireMock.Net/wiki/Proxying).
+
+## Using WireMock.Net in UnitTest framework
 You can use your favorite test framework and use WireMock within your tests, see
 [Wiki : UnitTesting](https://github.com/StefH/WireMock.Net/wiki/Using-WireMock-in-UnitTests).
 
