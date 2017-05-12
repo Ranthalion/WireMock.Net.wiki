@@ -9,7 +9,7 @@ WireMock.Net has the ability to selectively proxy requests through to other host
 
 ## Record (via proxy) and Save
 WireMock.Net has the ability to create stub mappings by recording them while you send requests. This can be used to quickly capture a collection of responses from a real service then use them offline in your tests.
-[Wiki : RecordAndSave](https://github.com/StefH/WireMock.Net/wiki/RecordAndSave).
+[Wiki : Record (via proxy) and Save](https://github.com/StefH/WireMock.Net/wiki/Record-(via-proxy)-AndSave).
 
 ## Using WireMock.Net in UnitTest framework
 You can use your favorite test framework and use WireMock within your tests, see
