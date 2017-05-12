@@ -1,5 +1,3 @@
-# Record (via proxy) and Save
-
 You can enable ProxyAndRecord functionality by defining the *ProxyAndRecordSettings* and by specifying an Url. See code example below.
 
 ```c#
