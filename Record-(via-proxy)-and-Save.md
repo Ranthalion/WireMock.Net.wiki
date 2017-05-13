@@ -5,7 +5,11 @@ var server = FluentMockServer.Start(new FluentMockServerSettings
 {
     Urls = new[] { "http://localhost:9095/" },
     StartAdminInterface = true,
-    ProxyAndRecordSettings = new ProxyAndRecordSettings { Url = "http://www.bbc.com" }
+    ProxyAndRecordSettings = new ProxyAndRecordSettings
+    {
+        Url = "http://www.bbc.com",
+        SaveMapping = true
+    }
 });
 ```
 
