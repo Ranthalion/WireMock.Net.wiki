@@ -28,7 +28,7 @@ Logged requests and responses received by the mock service.
 * `DELETE /__admin/requests` or `POST /__admin/requests/reset` --> Delete all received requests
 * `GET    /__admin/requests/{guid}` --> Get a single request
 * `POST   /__admin/requests/count` --> TODO
-* `POST   /__admin/requests/find` --> TODO
+* `POST   /__admin/requests/find` --> Find requests
 * `GET    /__admin/requests/unmatched` --> TODO
 * `GET    /__admin/requests/unmatched/near-misses` --> TODO
 
