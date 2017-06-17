@@ -264,6 +264,23 @@ Get a single request.
 
 
 #### `POST /__admin/requests/count` --> TODO
-#### `POST /__admin/requests/find` --> TODO
+#### `POST /__admin/requests/find`
+Find requests based on a criteria.
+
+Example request:
+```js
+{
+  "Path": {
+        "Matchers": [
+          {
+            "Name": "WildcardMatcher",
+            "Pattern": "/testjson"
+          }
+        ]
+      }
+}
+```
+
+
 #### `GET /__admin/requests/unmatched` --> TODO
 #### `GET /__admin/requests/unmatched/near-misses` --> TODO
