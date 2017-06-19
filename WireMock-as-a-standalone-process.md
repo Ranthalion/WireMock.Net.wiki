@@ -22,7 +22,8 @@ class Program
 {
     static void Main(string[] args)
     {
-        var settings = new FluentMockServerSettings { }; // see source code for all the possible properties
+        // see source code for all the possible properties
+        var settings = new FluentMockServerSettings { };
         bool allowPartialMapping = true;
         StandAloneApp.Start(settings, allowPartialMapping);
 
