@@ -40,5 +40,5 @@ public class WireMockService : IWireMockService
 }
 ```
 
-#Example
+# Example
 For a full working example, see [examples\WireMock.Net.WebApplication](https://github.com/WireMock-Net/WireMock.Net/tree/master/examples/WireMock.Net.WebApplication)
