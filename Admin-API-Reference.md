@@ -172,7 +172,8 @@ Example request:
       "BodyAsJson": { "result": "test - {{request.path}}" },
       "Headers": {
         "Content-Type": "application/json", "a" : "b"
-      }
+      },
+      "Delay": 10
     }
   }
 ```
@@ -241,8 +242,7 @@ Example request
     "Headers": {
       "Transformed-Postman-Token": "token is {{request.headers.Postman-Token}}",
       "Content-Type": "application/json"
-    },
-    "Delay: 10
+    }
   }
 }
 ```
