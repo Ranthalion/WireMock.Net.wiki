@@ -241,7 +241,8 @@ Example request
     "Headers": {
       "Transformed-Postman-Token": "token is {{request.headers.Postman-Token}}",
       "Content-Type": "application/json"
-    }
+    },
+    "Delay: 10
   }
 }
 ```
