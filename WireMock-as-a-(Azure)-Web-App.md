@@ -1,4 +1,4 @@
-It's also possible to run WireMock as a Web-Application on Azure.
+It's also possible to run WireMock as a Web-Application on Azure or IIS.
 
 # WireMockService
 See this code example how a App-Service could look:
