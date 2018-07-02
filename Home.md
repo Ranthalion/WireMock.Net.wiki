@@ -23,3 +23,9 @@ The WireMock admin API provides functionality to define the mappings via a http 
 
 ## WireMock as a standalone process
 This is quite straight forward to launch a mock server within a console application, see [Wiki : standalone](https://github.com/StefH/WireMock.Net/wiki/WireMock-as-a-standalone-process).
+
+## WireMock hosted in IIS or Azure
+It's also possible to run in IIS or as a WebApp in Azure. See [Wiki: IIS/Azure](https://github.com/WireMock-Net/WireMock.Net/wiki/WireMock-as-a-(Azure)-Web-App)
+
+## WireMock as Windows Service
+See [Wiki : Windows Service](https://github.com/WireMock-Net/WireMock.Net/wiki/WireMock-as-a-Windows-Service) on how to run as a Windows service.
