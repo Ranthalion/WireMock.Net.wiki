@@ -361,7 +361,7 @@ server
     Response.Create()
       .WithStatusCode(200)
       .WithHeader("Content-Type", "text/plain")
-      .WithBody("Hello world! Your path is {{request.path}.")
+      .WithBody("Hello world! Your path is {{request.path}}.")
       .WithTransformer()
   );
 ```
