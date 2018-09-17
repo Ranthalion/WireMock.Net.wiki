@@ -38,7 +38,7 @@ The JSON equivalent would be:
 }
 ```
 
-Proxy/intercept
+## Proxy/intercept
 
 The proxy/intercept pattern described above is achieved by adding a low priority proxy mapping with a broad URL match and any number of higher priority stub mappings e.g.
 
