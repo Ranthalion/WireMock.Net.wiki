@@ -10,7 +10,7 @@ The following frameworks are supported:
 - netstandard 2.0 (Microsoft.AspNetCore version 2.1.2)
 
 ## Build info
-To building on Windows you need:
+To building on **Windows** you need:
 - Microsoft .NET Framework [4.5.1 Developer Pack](https://www.microsoft.com/en-us/download/details.aspx?id=40772)
 - Microsoft .NET Framework [4.5.2 Developer Pack](https://www.microsoft.com/en-us/download/details.aspx?id=42637)
 - Microsoft .NET Framework [4.6 Targeting Pack](https://www.microsoft.com/en-us/download/confirmation.aspx?id=48136)
@@ -18,7 +18,7 @@ To building on Windows you need:
 - .NET Core 1.1 (https://www.microsoft.com/net/download/dotnet-core/1.1)
 - .NET Core 2.0 (https://www.microsoft.com/net/download/dotnet-core/2.0)
 
-To build on Linux (_not tested yet..._) you need:
+To build on **Linux** (_not tested yet..._) you need:
 - Mono ?
 - .NET Core 1.1 (https://www.microsoft.com/net/download/dotnet-core/1.1)
 - .NET Core 2.0 (https://www.microsoft.com/net/download/dotnet-core/2.0)
