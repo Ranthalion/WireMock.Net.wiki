@@ -4,9 +4,11 @@ WireMock.Net is controlled by mappings which define the **Request** and how this
 
 ## Mapping Definition
 
-sdsdsd
+todo...
 
-dsd
+## Response Definition
+
+todo...
 
 
 ## Adding or updating mappings
