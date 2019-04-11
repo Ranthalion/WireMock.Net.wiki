@@ -25,6 +25,14 @@ The mappings defined in the mock service.
 * `DELETE /__admin/mappings/{guid}` --> Delete a single stub mapping
 * `POST   /__admin/mappings/save` --> Save all persistent stub mappings to the backing store
 
+## /admin/files
+The files which can be used in the mappings.
+* `HEAD   /__admin/files/{filename.ext}` --> Checks if the file named {filename.ext} does exist.
+* `POST   /__admin/files/{filename.ext}` --> Creates a new file named {filename.ext} in the mappings folder on disk.
+* `PUT    /__admin/files/{filename.ext}` --> Updates an existing file named {filename.ext} in the mappings folder on disk.
+* `GET    /__admin/files/{filename.ext}` --> Get the content from the file named {filename.ext} in the mappings folder on disk.
+* `DELETE /__admin/files/{filename.ext}` --> Deletes a new file named {filename.ext} from the mappings folder on disk.
+
 ## /__admin/requests
 Logged requests and responses received by the mock service.
 * `GET    /__admin/requests` --> Get received requests
