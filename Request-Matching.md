@@ -17,6 +17,7 @@ At this moment these matchers are supported:
 * WildcardMatcher
 * RegexMatcher
 * XPathMatcher
+* JmesPathMatcher
 * JsonMatcher
 * JsonPathMatcher
 * SimMetricsMatcher
@@ -213,6 +214,62 @@ server
         "StatusCode": 200,
         "BodyDestination": "SameAsSource",
         "Body": "{ \"result\": \"JsonPathMatcher !!!\"}",
+        "UseTransformer": false
+    }
+}
+```
+
+```
+// matching
+{ "things": { "name": "RequiredThing" } }
+{ "things": [ { "name": "RequiredThing" }, { "name": "Wiremock" } ] }
+// not matching
+{ "price": 15 }
+{ "things": { "name": "Wiremock" } }
+```
+
+### Jmes Path (JmesPathMatcher)
+The JMESPath language is described in an ABNF grammar with a complete specification.
+A JSON body will be considered to match a path expression if the expression returns either a non-null single value (string, integer etc.), or a non-empty object or array.
+
+#### C#
+```csharp
+var server = FluentMockServer.Start();
+server
+  .Given(
+    Request.Create().WithPath("/jmespath_example").UsingGet()
+      .WithBody(new JmesPathMatcher("things.name == 'RequiredThing"));
+  )
+  .RespondWith(Response.Create().WithBody("Hello"));
+```
+
+#### JSON Mapping
+``` js
+{
+    "Guid": "55a600b8-9d6f-453f-90c6-3db2b0885ddb",
+    "Request": {
+        "Path": {
+            "Matchers": [
+                {
+                    "Name": "WildcardMatcher",
+                    "Pattern": "/jmespath_example",
+                    "IgnoreCase": false
+                }
+            ]
+        },
+        "Methods": [
+            "put"
+        ],
+        "Body": {
+            "Matcher": {
+                "Name": "JmesPathMatcher",
+                "Pattern": "things.name == 'RequiredThing')]"
+            }
+        }
+    },
+    "Response": {
+        "StatusCode": 200,
+        "Body": "{ \"result\": \"JmesPathMatcher !!!\"}",
         "UseTransformer": false
     }
 }
