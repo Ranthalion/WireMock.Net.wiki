@@ -164,10 +164,10 @@ server
 
 ```
 // matching
-{ "x": 1, "s": "s" }
+{ "x": 42, "s": "s" }
 
 // not matching
-{ "x": 2, "s": "x" }
+{ "x": 42, "s": "x" }
 ```
 
 
