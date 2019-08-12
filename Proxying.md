@@ -48,8 +48,8 @@ server
   .Given(
     Request.Create()
       .WithPath("/*")
-      .AtPriority(10)
   )
+  .AtPriority(10)
   .RespondWith(
     Response.Create()
       .WithProxy("http://otherhost.com")
@@ -60,8 +60,8 @@ server
   .Given(
     Request.Create()
       .WithPath("/api/override/123")
-      .AtPriority(1)
   )
+  .AtPriority(1)
   .RespondWith(
     Response.Create()
       .WithStatusCode(503)
