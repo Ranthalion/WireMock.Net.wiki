@@ -32,7 +32,8 @@ var server = FluentMockServer.Start(new FluentMockServerSettings
         Url = "http://www.bbc.com",
         SaveMapping = true,
         SaveMappingToFile = true,
-        BlackListedHeaders = new [] { "dnt", "Content-Length" }
+        BlackListedHeaders = new [] { "dnt", "Content-Length" },
+        BlackListedCookies = new [] { "c1", "c2" }
     }
 });
 ```
