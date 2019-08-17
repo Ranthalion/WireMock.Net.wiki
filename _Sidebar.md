@@ -2,8 +2,8 @@
 * [[Home]]
 * [[Settings]]
 * Admin REST API
-  * [[Mapping]]
   * [[Admin API Reference]]
+  * [[Mapping]]
 * [[Stubbing]]
 * [[Request Matching]]
 * [[Request Matching]]
