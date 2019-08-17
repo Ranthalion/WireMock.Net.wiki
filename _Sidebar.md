@@ -1,10 +1,10 @@
 # Pages
 * [[Home]]
 * [[Settings]]
-* [[Mappings & Stubbing ]]
+* Admin REST API
+  * [[Mapping]]
   * [[Admin API Reference]]
-  * [[Mappings]]
-  * [[Stubbing]]
+* [[Stubbing]]
 * [[Request Matching]]
 * [[Request Matching]]
 * [[Response Templating]]
@@ -16,5 +16,6 @@
   * [[WireMock as a Windows Service]]
 * Advanced
   * [[Scenarios and States]]
+  * [[Using HTTPS (SSL)]]
   * [[Development Information]]
   * [[MyGet preview versions]]
