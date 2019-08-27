@@ -15,11 +15,11 @@ At this moment these matchers are supported:
 * [LinqMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#dynamic-linq-linqmatcher)
 * [JsonMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#json-jsonmatcher)
 * [JsonPathMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#json-path-jsonpathmatcher)
+* [JmesPathMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#jmes-path-jmespathmatcher)
 * ExactMatcher
 * WildcardMatcher
 * RegexMatcher
 * XPathMatcher
-* JmesPathMatcher
 * SimMetricsMatcher
 
 ## Dynamic Linq (LinqMatcher)
