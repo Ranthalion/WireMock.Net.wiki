@@ -15,6 +15,7 @@
   * [[WireMock as a Windows Service]]
 * Advanced
   * [[Scenarios and States]]
+  * [[Faults]]
   * [[Using HTTPS (SSL)]]
   * [[Development Information]]
   * [[MyGet preview versions]]
