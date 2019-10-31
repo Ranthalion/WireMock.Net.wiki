@@ -13,7 +13,7 @@ CI builds for `WireMock.Net` and `WireMock.Net.Standalone` are available at this
 ### Use Feed to select NuGet
 Now you can use the preview NuGet in your application
 
-![MyGet Use](http://i66.tinypic.com/vaut4.png)
+![MyGet Use](https://raw.githubusercontent.com/WireMock-Net/WireMock.Net/master/resources/MyGet-Use.png)
 
 5. Switch the feed
 6. Select the version you want to use
