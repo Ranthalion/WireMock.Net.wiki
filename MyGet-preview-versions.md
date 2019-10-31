@@ -1,7 +1,7 @@
 # MyGet
 CI builds for `WireMock.Net` and `WireMock.Net.Standalone` are available at this feed: https://www.myget.org/F/wiremock-net/api/v3/index.json 
 
-## Configuration in VS 2017
+## Configuration in Visual Studio
 ### Add Feed
 ![MyGet config](http://i67.tinypic.com/34tbjf4.png)
 
