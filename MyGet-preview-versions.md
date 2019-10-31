@@ -3,7 +3,7 @@ CI builds for `WireMock.Net` and `WireMock.Net.Standalone` are available at this
 
 ## Configuration in Visual Studio
 ### Add Feed
-![MyGet config](http://i67.tinypic.com/34tbjf4.png)
+![MyGet config](https://raw.githubusercontent.com/WireMock-Net/WireMock.Net/master/resources/MyGet-Config.png)
 
 1. Click the wheel
 2. Add a new feed
