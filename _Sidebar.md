@@ -4,6 +4,7 @@
 * Admin REST API
   * [[Admin API Reference]]
   * [[Mapping]]
+* [[Proxying]]
 * [[Stubbing]]
 * [[Request Matching]]
 * [[Response Templating]]
