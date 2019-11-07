@@ -1,5 +1,5 @@
 # Global Proxy
-It's possible to start the WireMockk server in Proxy mode, this means that all requests are proxied to the real URL. And the mappings can be recorded and saved.
+It's possible to start the WireMockk server in Proxy mode, this means that **all** requests are proxied to the real URL. And the mappings can be recorded and saved.
 
 ### Example
 Setup a proxy to samples.openweathermap.org
