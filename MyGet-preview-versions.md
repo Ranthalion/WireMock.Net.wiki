@@ -16,7 +16,8 @@ Now you can use the preview NuGet in your application
 ![MyGet Use](https://raw.githubusercontent.com/WireMock-Net/WireMock.Net/master/resources/MyGet-Use.png)
 
 5. Switch the feed
-6. Select the version you want to use
+6. Tick `Include prerelease` checkbox
+7. Select the version you want to use
 
 
 
