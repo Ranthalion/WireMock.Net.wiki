@@ -22,7 +22,7 @@ Allow the usage of CSharpCodeMatcher, default is not allowed because it can be d
 ### ProxyAndRecordSettings
 You can enable ProxyAndRecord functionality by defining the *ProxyAndRecordSettings* and by specifying an Url. See code example below.
 ```c#
-var server = FluentMockServer.Start(new FluentMockServerSettings
+var server = WireMockServer.Start(new FluentMockServerSettings
 {
     Urls = new[] { "http://localhost:9095/" },
     StartAdminInterface = true,
