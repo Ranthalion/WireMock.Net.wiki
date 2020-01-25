@@ -30,7 +30,7 @@ public static class Program
 	}
 	#endregion
 
-	private static FluentMockServer _server;
+	private static WireMockServer _server;
 
 	static void Main(string[] args)
 	{
