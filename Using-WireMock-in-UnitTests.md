@@ -8,7 +8,7 @@ Below a simple example using Nunit and NFluent test assertion library:
 [SetUp]
 public void StartMockServer()
 {
-    _server = FluentMockServer.Start();
+    _server = WireMockServer.Start();
 }
 
 [Test]
