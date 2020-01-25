@@ -7,7 +7,7 @@ For example, suppose we’re writing a to-do list application consisting of a ri
 Example test code:
 ```c#
 // Assign
-_server = FluentMockServer.Start();
+_server = WireMockServer.Start();
 
 _server
 	.Given(Request.Create()
