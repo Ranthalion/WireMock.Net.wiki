@@ -13,7 +13,7 @@ It's also possible to define a percentage (value between 0 and 1) when this faul
 
 ## C# Example
 ``` c#
-var server = FluentMockServer.Start();
+var server = WireMockServer.Start();
 
 server
     .Given(Request.Create().WithPath("/fault").UsingGet())
