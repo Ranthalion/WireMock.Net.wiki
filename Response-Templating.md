@@ -4,7 +4,7 @@ This enables attributes of the request to be used in generating the response e.g
 
 C# Example:
 ```csharp
-var server = FluentMockServer.Start();
+var server = WireMockServer.Start();
 server
   .Given(
     Request.Create().WithPath("/some/thing").UsingGet()
@@ -74,7 +74,7 @@ It's possible to return random data using the `Random` Handlebars function.
 #### Random Text
 **Example**: to generate a random string between 8 and 20 characters, use this code in C#:
 ```csharp
-var server = FluentMockServer.Start();
+var server = WireMockServer.Start();
 server
     .Given(Request.Create().WithPath("/random").UsingGet())
     .RespondWith(Response.Create()
@@ -132,7 +132,7 @@ Two functions are present:
 #### JsonPath.SelectToken
 This can be used in C# like:
 ```csharp
-var server = FluentMockServer.Start();
+var server = WireMockServer.Start();
 server
     .Given(Request.Create().WithPath("/jsonpathtestToken").UsingPost())
     .RespondWith(Response.Create()
@@ -208,7 +208,7 @@ Three functions are present:
 #### XPath.SelectSingleNode
 This can be used in C# like:
 ```csharp
-var server = FluentMockServer.Start();
+var server = WireMockServer.Start();
 server
     .Given(Request.Create().WithPath("/xpath1").UsingPost())
     .RespondWith(Response.Create()
