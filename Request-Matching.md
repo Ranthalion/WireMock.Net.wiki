@@ -581,7 +581,7 @@ A JSON Mapping example looks like:
       "Matchers": [
         {
           "Name": "WildcardMatcher",
-          "Pattern": "/doesnot-need-a-key"
+          "Pattern": "/needs-a-key"
         }
       ]
     },
