@@ -8,14 +8,14 @@ public class WireMockService : IWireMockService
 {
 	private static int sleepTime = 30000;
 	private readonly ILogger _logger;
-	private readonly IFluentMockServerSettings _settings;
+	private readonly IWireMockServerSettings _settings;
 
 	private class Logger : IWireMockLogger
 	{
 		// Implement all methods from the IWireMockLogger here ...
 	}
 
-	public WireMockService(ILogger logger, IFluentMockServerSettings settings)
+	public WireMockService(ILogger logger, IWireMockServerSettings settings)
 	{
 		_logger = logger;
 		_settings = settings;
