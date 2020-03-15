@@ -20,3 +20,5 @@
   * [[Using HTTPS (SSL)]]
   * [[Development Information]]
   * [[MyGet preview versions]]
+* Errors
+  * [[Could not load file or assembly RestEase]]
