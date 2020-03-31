@@ -22,3 +22,4 @@
   * [[MyGet preview versions]]
 * Errors
   * [[Could not load file or assembly RestEase]]
+  * [[Conflict-on-Microsoft.CodeAnalysis.CSharp]] 
