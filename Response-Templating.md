@@ -73,7 +73,7 @@ All of the standard helpers (template functions) provided by the [C# Handlebars 
 The following extra helpers are present in WireMock.Net:
 - JsonPath.SelectToken & JsonPath.SelectTokens
 - Linq
-- [Random]()
+- [Random](#random)
 - Regex.Match
 - XPath.SelectSingleNode & XPath.SelectNodes & XPath.Evaluate
 - Xeger
