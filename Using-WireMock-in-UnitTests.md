@@ -38,3 +38,5 @@ public void ShutdownServer()
     _server.Stop();
 }
 ```
+
+For some more examples: see https://github.com/bredah/csharp-wiremock
