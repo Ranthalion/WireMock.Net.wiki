@@ -6,7 +6,9 @@
   * [[Mapping]]
 * [[Proxying]]
 * [[Stubbing]]
-* [[Request Matching]]
+* Request Matching
+  * [[Request Matching]]
+  * [[Request Matching Tips]]
 * [[Response Templating]]
 * Unit Testing
   * [[Using WireMock in UnitTests]]
