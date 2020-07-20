@@ -4,6 +4,7 @@
 * Admin REST API
   * [[Admin API Reference]]
   * [[Mapping]]
+  * [[Compatibility WireMock.org]]
 * [[Proxying]]
 * [[Stubbing]]
 * Request Matching
