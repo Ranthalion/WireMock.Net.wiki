@@ -21,6 +21,7 @@
   * [[Scenarios and States]]
   * [[Faults]]
   * [[Using HTTPS (SSL)]]
+  * [[KestrelServerOptions]]
   * [[Development Information]]
   * [[MyGet preview versions]]
 * Errors
