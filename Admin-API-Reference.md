@@ -172,7 +172,7 @@ Example request:
 {
     "Guid": "dae02a0d-8a33-46ed-aab0-afbecc8643e3",
     "Request": {
-      "Url": "/testabc",
+      "Path": "/testabc",
       "Methods": [
         "put"
       ],
