@@ -16,6 +16,7 @@ At this moment these matchers are supported:
 * [LinqMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#dynamic-linq-linqmatcher)
 * [CSharpCodeMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#csharp-code-csharpcodematcher)
 * [JsonMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#json-jsonmatcher)
+* [JsonPartialMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#json-jsonpartialmatcher)
 * [JsonPathMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#json-path-jsonpathmatcher)
 * [JmesPathMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#jmes-path-jmespathmatcher)
 * [XPathMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#xpathmatcher)
@@ -265,7 +266,6 @@ server
 { "x": 42, "s": "?" }
 ```
 
-
 #### C# option 3
 It's also possible to use set `IgnoreCase` to true, this means that the PropertNames and PropertyValues will be matced regarding any case.
 ```csharp
@@ -316,6 +316,8 @@ server
 // matching
 { "X": 42, "s": "S" }
 ```
+
+
 
 ### JSON Path (JsonPathMatcher)
 Deems a match if the attribute value is valid JSON and matches the JSON Path expression supplied.
