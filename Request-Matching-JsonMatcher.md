@@ -22,7 +22,7 @@ server
         "Path": {
             "Matchers": [
                 {
-                    "Name": "WildcardMatcher",
+                    "Name": "JsonMatcher",
                     "Pattern": "/jsonmatcher1"
                 }
             ]
@@ -66,7 +66,7 @@ server
         "Path": {
             "Matchers": [
                 {
-                    "Name": "WildcardMatcher",
+                    "Name": "JsonMatcher",
                     "Pattern": "/jsonmatcher2"
                 }
             ]
