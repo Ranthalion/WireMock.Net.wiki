@@ -14,6 +14,7 @@
 * Unit Testing
   * [[Using WireMock in UnitTests]]
 * Using WireMock
+  * [[WireMock as dotnet tool]]
   * [[WireMock as a standalone process]]
   * [[WireMock as a (Azure) Web App]]
   * [[WireMock as a Windows Service]]
