@@ -13,3 +13,5 @@ Start the WireMock.Net server:
 ``` cmd
 dotnet-wiremock
 ```
+
+See [[WireMock commandlineparameters]] for all supported commandline arguments.
