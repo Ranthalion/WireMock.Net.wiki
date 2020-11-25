@@ -16,7 +16,7 @@ class Program
 }
 ```
 
-See [[WireMock commandlineparameters]] for all supported commandline arguments.
+See [[WireMock commandline parameters]] for all supported commandline arguments.
 
 ### Option 2 : using the WireMock.Net.StandAlone library using the settings object
 ```c#
