@@ -1,6 +1,6 @@
-# WireMock.Net commandline parameters
-
 The following commandline arguments can be defined for [[WireMock as dotnet tool]] and [[WireMock as a standalone process]].
+
+<br>
 
 | Argument Name| Value Type | Default | Description |
 | - | - | - | - |
