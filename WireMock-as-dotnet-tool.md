@@ -7,3 +7,9 @@ Install locally:
 ``` cmd
 dotnet tool install --global dotnet-wiremock
 ```
+
+## Usage
+Start the WireMock.Net server:
+``` cmd
+dotnet-wiremock
+```
