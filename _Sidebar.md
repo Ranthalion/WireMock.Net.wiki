@@ -26,5 +26,6 @@
   * [[Development Information]]
   * [[MyGet preview versions]]
 * Errors
-  * [[Could not load file or assembly RestEase]]
+  * [[Xamarin---Could-not-load-file-or-assembly]]
   * [[Conflict-on-Microsoft.CodeAnalysis.CSharp]] 
+  * [[Could not load file or assembly RestEase]]
