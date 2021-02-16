@@ -17,3 +17,5 @@ It's also possible to copy the mapping files in a folder so that these will be p
 Place the .json mappings files in `__admin\mappings` folder.
 
 For example, see [this location](https://github.com/WireMock-Net/WireMock.Net/tree/master/examples/WireMock.Net.Console.NET5/__admin/mappings).
+
+See also [the settings](https://github.com/WireMock-Net/WireMock.Net/wiki/Settings#readstaticmappings) for more information about how to define the settings.
