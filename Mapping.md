@@ -7,6 +7,9 @@ WireMock.Net is controlled by mappings which define the **Request** and how this
 Adding or updating mappings can be done via the 
 
 - [REST Admin interface](https://github.com/WireMock-Net/WireMock.Net/wiki/Admin-API-Reference) 
-- 
-- hard-coded via [C# code](https://github.com/WireMock-Net/WireMock.Net/wiki/WireMock-as-a-standalone-process#option-3--coding-yourself);
+- hard-coded via [C# code](https://github.com/WireMock-Net/WireMock.Net/wiki/WireMock-as-a-standalone-process#option-3--coding-yourself)
+- [Static Mappings](#Static Mappings)
+
+
+## Static Mappings
 
