@@ -7,7 +7,7 @@
   * [[Compatibility WireMock.org]]
 * [[Proxying]]
 * [[Stubbing]]
-* [[Webhook}}
+* [[Webhook]]
 * Request Matching
   * [[Request Matching]]
   * [[Request Matching Tips]]
