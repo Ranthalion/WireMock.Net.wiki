@@ -60,7 +60,7 @@ Or via posting this mapping:
     },
     "Webhook": {
         "Request": {
-            "Url": "http://{{wm_hostname}}/post",
+            "Url": "https://any-endpoint.com",
             "Method": "POST",
             "Headers": {
                 "x": "x-value"
