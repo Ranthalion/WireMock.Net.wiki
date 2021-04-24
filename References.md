@@ -1,0 +1,1 @@
+- https://pcholko.com/posts/2021-04-05/wiremock-integration-test/
