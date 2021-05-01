@@ -5,7 +5,7 @@
 # Blogs
 
 - https://ambertests.com/2018/12/13/c-advent-wiremock-net/
-- https://www.youtube.com/watch?v=IJa6DyJOxzk
+- https://alastaircrabtree.com/stubbing-your-way-to-automated-e2e-testing-api-first-with-wiremock/
 - https://pcholko.com/posts/2021-04-05/wiremock-integration-test/
 - https://angela-evans.com/wiremock-net-for-better-integration-tests/
 - https://www.aschommer.de/blog/api-mocking-with-wiremocknet.html
