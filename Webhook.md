@@ -1,4 +1,4 @@
-It's also possible to define a Webhook for a mapping. 
+It's also possible to define a Webhook (or multiple Webhooks) for a mapping. 
 
 With this you can send request to a specific URL after serving mocked response to a request.
 
