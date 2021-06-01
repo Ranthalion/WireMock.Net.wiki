@@ -5,6 +5,7 @@
 
 # Blogs
 
+- https://www.alexhyett.com/using-wiremock-net-integration-tests/
 - https://ambertests.com/2018/12/13/c-advent-wiremock-net/
 - https://alastaircrabtree.com/stubbing-your-way-to-automated-e2e-testing-api-first-with-wiremock/
 - https://pcholko.com/posts/2021-04-05/wiremock-integration-test/
