@@ -125,6 +125,7 @@ In addition to the standard helpers, also the helpers from [Handlebars.Net.Helpe
 
 # Extra WireMock.Net Handlebars helpers
 The following extra helpers are present in WireMock.Net:
+- [Humanizer](https://github.com/Handlebars-Net/Handlebars.Net.Helpers/wiki/Humanizer)
 - [JsonPath.SelectToken & JsonPath.SelectTokens](#jsonpath)
 - Linq
 - [Random](#random)
