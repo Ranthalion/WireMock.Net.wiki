@@ -6,6 +6,7 @@
 
 # Blogs
 
+- https://peterdaugaardrasmussen.com/2021/09/02/csharp-a-simple-wiremock-setup/
 - https://www.alexhyett.com/using-wiremock-net-integration-tests/
 - https://ambertests.com/2018/12/13/c-advent-wiremock-net/
 - https://alastaircrabtree.com/stubbing-your-way-to-automated-e2e-testing-api-first-with-wiremock/
