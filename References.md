@@ -4,9 +4,13 @@
 - [Writing robust integration tests in .NET with WireMock.NET by Nick Chapsas](https://www.youtube.com/watch?v=YU3ohofu6UU)
 - [Wiremock .NET - .NET Meetup Vienna Feburary 2020 by DotNetDevs Austria](https://www.youtube.com/watch?v=IJa6DyJOxzk)
 
-# Blogs
+# Blogs from Peter Daugaard Rasmussen
+- [a-simple-wiremock-setup](https://peterdaugaardrasmussen.com/2021/09/02/csharp-a-simple-wiremock-setup/)
+- [how-to-match-a-path-with-a-wildcard-using-wiremock/](https://peterdaugaardrasmussen.com/2021/09/05/csharp-how-to-match-a-path-with-a-wildcard-using-wiremock/)
+- [how-to-match-a-specific-header-using-wiremock](https://peterdaugaardrasmussen.com/2021/09/07/csharp-how-to-match-a-specific-header-using-wiremock/)
+- [how-to-set-up-scenarios-with-wiremock](https://peterdaugaardrasmussen.com/2021/09/08/csharp-how-to-set-up-scenarios-with-wiremock/)
 
-- https://peterdaugaardrasmussen.com/2021/09/02/csharp-a-simple-wiremock-setup/
+# Blogs
 - https://www.alexhyett.com/using-wiremock-net-integration-tests/
 - https://ambertests.com/2018/12/13/c-advent-wiremock-net/
 - https://alastaircrabtree.com/stubbing-your-way-to-automated-e2e-testing-api-first-with-wiremock/
