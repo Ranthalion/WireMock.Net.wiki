@@ -11,6 +11,7 @@
 - [how-to-set-up-scenarios-with-wiremock](https://peterdaugaardrasmussen.com/2021/09/08/csharp-how-to-set-up-scenarios-with-wiremock/)
 
 # Blogs
+- https://dev.to/jsdevelopermano/api-mocking-with-wiremock-net-akj
 - https://www.alexhyett.com/using-wiremock-net-integration-tests/
 - https://ambertests.com/2018/12/13/c-advent-wiremock-net/
 - https://alastaircrabtree.com/stubbing-your-way-to-automated-e2e-testing-api-first-with-wiremock/
