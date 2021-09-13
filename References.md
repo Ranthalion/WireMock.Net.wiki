@@ -9,6 +9,7 @@
 - [how-to-match-a-path-with-a-wildcard-using-wiremock/](https://peterdaugaardrasmussen.com/2021/09/05/csharp-how-to-match-a-path-with-a-wildcard-using-wiremock/)
 - [how-to-match-a-specific-header-using-wiremock](https://peterdaugaardrasmussen.com/2021/09/07/csharp-how-to-match-a-specific-header-using-wiremock/)
 - [how-to-set-up-scenarios-with-wiremock](https://peterdaugaardrasmussen.com/2021/09/08/csharp-how-to-set-up-scenarios-with-wiremock/)
+- [How to set priority for request matching in Wiremock.Net](https://peterdaugaardrasmussen.com/2021/09/12/csharp-how-to-set-priority-in-wiremock-net/)
 
 # Blogs
 - https://dev.to/jsdevelopermano/api-mocking-with-wiremock-net-akj
