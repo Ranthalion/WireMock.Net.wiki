@@ -8,6 +8,8 @@ Install locally:
 dotnet tool install --global dotnet-wiremock
 ```
 
+In case you also use private NuGet endpoints, follow this [link](https://github.com/dotnet/sdk/issues/9555#issuecomment-484585146) to solve authentication errors.
+
 ## Usage
 Start the WireMock.Net server:
 ``` cmd
