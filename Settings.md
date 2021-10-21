@@ -124,6 +124,12 @@ The username needed for __admin access.
 ### AdminPassword
 The password needed for __admin access.
 
+### AdminAzureADTenant
+The AzureAD Tenant needed for __admin access.
+
+### AdminAzureADTenant
+The AzureAD Audience / Resource for __admin access.
+
 ### RequestLogExpirationDuration
 The RequestLog expiration in hours (optional).
 
