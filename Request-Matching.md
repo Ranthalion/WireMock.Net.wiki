@@ -204,7 +204,7 @@ server
         "Body": {
             "Matcher": {
                 "Name": "JmesPathMatcher",
-                "Pattern": "things.name == 'RequiredThing')]"
+                "Pattern": "things.name == 'RequiredThing'"
             }
         }
     },
