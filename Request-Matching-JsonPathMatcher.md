@@ -46,10 +46,11 @@ server
 }
 ```
 
-```
+``` js
 // matching
 { "things": { "name": "RequiredThing" } }
 { "things": [ { "name": "RequiredThing" }, { "name": "Wiremock" } ] }
+
 // not matching
 { "price": 15 }
 { "things": { "name": "Wiremock" } }
