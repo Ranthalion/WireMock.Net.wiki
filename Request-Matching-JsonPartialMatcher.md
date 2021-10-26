@@ -49,7 +49,7 @@ server
 }
 ```
 
-```
+``` js
 // matching
 { "test": "abc" }
 
