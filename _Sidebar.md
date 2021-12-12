@@ -27,6 +27,7 @@
   * [[Faults]]
   * [[Using HTTPS (SSL)]]
   * [[KestrelServerOptions]]
+  * [[RegexExtended]]
   * [[Development Information]]
   * [[MyGet preview versions]]
 * Errors
