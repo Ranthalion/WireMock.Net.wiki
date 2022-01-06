@@ -2,7 +2,8 @@
 When calling WireMock.Net Server from a frontend applicatie (React / Angular), a CORS error is returned:
 
 ```
-Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at http://localhost:9091/__admin/mappings.
+Cross-Origin Request Blocked: 
+The Same Origin Policy disallows reading the remote resource at http://localhost:9091/__admin/mappings.
 (Reason: CORS header ‘Access-Control-Allow-Origin’ missing). Status code: 200.
 ```
 
