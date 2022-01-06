@@ -26,6 +26,7 @@
   * [[Scenarios and States]]
   * [[Faults]]
   * [[Using HTTPS (SSL)]]
+  * [[Cors]]
   * [[KestrelServerOptions]]
   * [[RegexExtended]]
   * [[Development Information]]
