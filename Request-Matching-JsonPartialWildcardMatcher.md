@@ -64,3 +64,6 @@ server
 #### IgnoreCase
 It's also possible to use set `IgnoreCase` to true, this means that the PropertNames and PropertyValues will be matched regarding any case.
 Same logic as the normal JsonMatcher.
+
+### Notes
+- For now it's only possible to use this matcher to match on string-values.
