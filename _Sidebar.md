@@ -31,6 +31,7 @@
   * [[RegexExtended]]
   * [[Development Information]]
   * [[MyGet preview versions]]
+  * [[Building Project]]
 * Errors
   * [[Xamarin---Could-not-load-file-or-assembly]]
   * [[Conflict-on-Microsoft.CodeAnalysis.CSharp]] 
