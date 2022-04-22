@@ -24,14 +24,14 @@
   * [[WireMock as a Windows Service]]
 * Advanced
   * [[Scenarios and States]]
+  * [[Pact]]
   * [[Faults]]
   * [[Using HTTPS (SSL)]]
   * [[Cors]]
   * [[KestrelServerOptions]]
   * [[RegexExtended]]
-  * [[Development Information]]
   * [[MyGet preview versions]]
-  * [[Building Project]]
+  * [[Development Information]]
 * Errors
   * [[Xamarin---Could-not-load-file-or-assembly]]
   * [[Conflict-on-Microsoft.CodeAnalysis.CSharp]] 
