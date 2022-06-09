@@ -5,11 +5,14 @@ var server1 = WireMockServer.Start(port: 8443, ssl: true);
 
 // or like this
 
-var server2 = WireMockServer.Start(new FluentMockServerSettings
+var server2 = WireMockServer.Start(new WireMockServerSettings
 {
     Urls = new[] { "http://localhost:9091", "https://localhost:9443" }
 });
 ```
+
+## HTTPS and certificates
+See [WIKI : Settings - Certificate Settings](https://github.com/WireMock-Net/WireMock.Net/wiki/Settings#certificatesettings).
 
 ## Windows
 ### .NET Standard / .NET Core
