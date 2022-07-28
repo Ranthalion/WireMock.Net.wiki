@@ -1,5 +1,5 @@
 # WireMockServerSettings
-The interface [IWireMockServerSettings.cs](https://github.com/WireMock-Net/WireMock.Net/blob/master/src/WireMock.Net/Settings/IWireMockServerSettings.cs) defines the configuration from the WireMock.Net server.
+The interface [WireMockServerSettings.cs](https://github.com/WireMock-Net/WireMock.Net/blob/master/src/WireMock.Net/Settings/WireMockServerSettings.cs) defines the configuration from the WireMock.Net server.
 
 ### Port
 The port to listen on.
