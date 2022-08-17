@@ -30,6 +30,8 @@ server
 HTTP methods currently supported are: GET, POST, PUT, DELETE, HEAD. You can specify ANY (`.UsingAny`) if you want the stub mapping to match on any request method.
 
 ### Json Mapping example
+The same mapping as above, expressed in a json mapping:
+
 ``` json
 {
     "Request": {
@@ -54,6 +56,8 @@ HTTP methods currently supported are: GET, POST, PUT, DELETE, HEAD. You can spec
     }
 }
 ```
+
+More details on the json mapping API can be found here : [Admin-API-Reference](https://github.com/WireMock-Net/WireMock.Net/wiki/Admin-API-Reference).
 
 ### C# Example for a body with bytes
 
