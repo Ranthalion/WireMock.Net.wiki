@@ -26,7 +26,7 @@ server
         "Path": {
             "Matchers": [
                 {
-                    "Name": "JsonPartialMatcher",
+                    "Name": "WildcardMatcher",
                     "Pattern": "/jsonpartialmatcher1"
                 }
             ]
@@ -36,7 +36,7 @@ server
         ],
         "Body": {
             "Matcher": {
-                "Name": "JsonMatcher",
+                "Name": "JsonPartialMatcher",
                 "Pattern": "{ \"test\": \"abc\" }"
             }
         }
