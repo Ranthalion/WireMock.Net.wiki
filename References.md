@@ -8,6 +8,7 @@
 - [API mocking in C# with WireMock.Net](https://www.ontestautomation.com/api-mocking-in-csharp-with-wiremock-net/)
 
 # Blogs from Peter Daugaard Rasmussen
+- [How to get started with WireMock and stub a simple request](https://peterdaugaardrasmussen.com/2022/09/22/csharp-how-to-get-started-with-wiremock/)
 - [a-simple-wiremock-setup](https://peterdaugaardrasmussen.com/2021/09/02/csharp-a-simple-wiremock-setup/)
 - [how-to-match-a-path-with-a-wildcard-using-wiremock/](https://peterdaugaardrasmussen.com/2021/09/05/csharp-how-to-match-a-path-with-a-wildcard-using-wiremock/)
 - [how-to-match-a-specific-header-using-wiremock](https://peterdaugaardrasmussen.com/2021/09/07/csharp-how-to-match-a-specific-header-using-wiremock/)
