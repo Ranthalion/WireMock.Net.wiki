@@ -4,6 +4,7 @@ It's also possible to run WireMock as a Web-Application on Azure or IIS.
 * https://weblog.west-wind.com/posts/2016/Jun/06/Publishing-and-Running-ASPNET-Core-Applications-with-IIS
 * https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/iis/development-time-iis-support?view=aspnetcore-2.1
 * https://github.com/WireMock-Net/WireMock.Net/blob/master/examples/WireMock.Net.WebApplication.NETCore3/readme.md
+* https://github.com/WireMock-Net/WireMock.Net/issues/564
 
 # WireMockService
 
