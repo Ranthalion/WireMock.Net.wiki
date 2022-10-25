@@ -67,6 +67,8 @@ public class WireMockService : IWireMockService
 # Example on Windows
 For a full working example, see [examples\WireMock.Net.WebApplication.NETCore3](https://github.com/WireMock-Net/WireMock.Net/tree/master/examples/WireMock.Net.WebApplication.NETCore3)
 
+## Publish Settings
+![image](https://user-images.githubusercontent.com/249938/197809823-f8607201-74a8-4a53-bfef-bfbebfad8136.png)
 
 # Example on Linux
 For a full working example, see [examples\WireMock.Net.WebApplication.NET6](https://github.com/WireMock-Net/WireMock.Net/tree/master/examples/WireMock.Net.WebApplication.NET6)
