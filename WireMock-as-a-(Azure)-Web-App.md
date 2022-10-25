@@ -75,3 +75,5 @@ For a full working example, see [examples\WireMock.Net.WebApplication.NET6](http
 
 ## Publish settings:
 ![image](https://user-images.githubusercontent.com/249938/197809430-f8f29770-f283-4273-89a4-6eff03443027.png)
+
+![image](https://user-images.githubusercontent.com/249938/197813900-ec890c9f-ec77-4da5-809e-b2d48a29c5b6.png)
