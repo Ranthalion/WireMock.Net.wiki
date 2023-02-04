@@ -16,6 +16,7 @@
 - [How to set priority for request matching in Wiremock.Net](https://peterdaugaardrasmussen.com/2021/09/12/csharp-how-to-set-priority-in-wiremock-net/)
 
 # Blogs
+- https://azurecodingarchitect.com/posts/wiremock_net/
 - https://xpirit.com/real-world-mocking-http-services-testing-in-c-using-wiremock-net/
 - https://dev.to/jsdevelopermano/api-mocking-with-wiremock-net-akj
 - https://www.alexhyett.com/using-wiremock-net-integration-tests/
