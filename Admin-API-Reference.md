@@ -63,7 +63,7 @@ The mappings defined in the mock service.
 * `PUT    /__admin/mappings/{guid}` --> Update a stub mapping
 * `DELETE /__admin/mappings/{guid}` --> Delete a single stub mapping
 * `POST   /__admin/mappings/save` --> Save all persistent stub mappings to the backing store<br>
-  (by default this is `\bin\{x}\__admin\mappings`. Where `{x}` is the platform and build configuration)
+  (by default this is _\bin\{x}\__admin\mappings_. Where _{x}_ is the platform and build configuration)
 
 ## /admin/files
 The files which can be used in the mappings.
