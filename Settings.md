@@ -82,7 +82,13 @@ var server = WireMockServer.Start(new FluentMockServerSettings
             Password = "pwd",
             Address = "http://company.proxy"
         },
-        UseDefinedRequestMatchers = false
+        UseDefinedRequestMatchers = false,
+        ReplaceSettings = new ProxyUrlReplaceSettings
+        {
+            "OldValue" = "old",
+            "NewValue" = "new",
+            
+        }
     }
 });
 ```
