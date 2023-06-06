@@ -17,6 +17,7 @@
 * [[Response Templating]]
 * Unit Testing
   * [[Using WireMock in UnitTests]]
+  * [[Using WireMock.Net.Testcontainers]]
   * [[FluentAssertions]]
 * Using WireMock
   * [[WireMock as dotnet tool]]
