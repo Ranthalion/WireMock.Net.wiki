@@ -93,6 +93,7 @@ At this moment these matchers are supported:
 * [ExactMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#exact-matcher-exactmatcher)
 * [LinqMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#dynamic-linq-linqmatcher)
 * [CSharpCodeMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#csharp-code-csharpcodematcher)
+* [GraphQLMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching#graphql-schema-GraphQLMatcher)
 * [JsonMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching-JsonMatcher)
 * [JsonPartialMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching-JsonPartialMatcher)
 * [JsonPartialWildcardMatcher](https://github.com/WireMock-Net/WireMock.Net/wiki/Request-Matching-JsonPartialWildcardMatcher)
@@ -204,7 +205,6 @@ server
 * Note that this functionality will only work if enabled in the settings (`AllowCSharpCodeMatcher = true`).
 * The argument-name from the string or JObject to match will be `it`.
 
-
 #### C# option
 ```csharp
 var server = WireMockServer.Start();
@@ -248,6 +248,9 @@ server
     }
 }
 ```
+
+## GraphQL Schema (GraphQLMatcher)
+This matcher
 
 ### Jmes Path (JmesPathMatcher)
 The JMESPath language is described in an ABNF grammar with a complete specification.
