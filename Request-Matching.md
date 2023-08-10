@@ -18,7 +18,7 @@ Most matchers have 2 extra properties:
 ## Example Matchings
 
 ### Path
-### C# example
+#### C# example
 ``` c#
 server
   .Given(Request
@@ -44,7 +44,7 @@ server
 ````
 
 ### Url
-### C# example
+#### C# example
 ``` c#
 server
   .Given(Request
