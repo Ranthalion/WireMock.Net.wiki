@@ -1,7 +1,7 @@
 # :one: Request Matching
 WireMock.Net supports matching of requests to stubs and verification queries using the following parts:
 
-* [Path] (#path)
+* [Path](#path)
 * [URL](#url)
 * HTTP Method
 * [Query parameters](#query-parameters)
