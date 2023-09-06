@@ -11,13 +11,13 @@ The only solution for this is to apply the following changes to your project:
 
 ``` xml
  <PackageReference Include="MailKit" Version="4.1.0" />
- <PackageReference Include="MimeKit" Version="4.1.0"> ⭐
+
+ <!-- ⭐ Add an Alias for the MimeKit NuGet -->
+ <PackageReference Include="MimeKit" Version="4.1.0">
    <Aliases>MimeKitAlias</Aliases>
  </PackageReference>
  <PackageReference Include="WireMock.Net" Version="1.5.35" />
 ```
-
-⭐ add an Alias for the MimeKit NuGet
 
 In your C# code change this:
 
