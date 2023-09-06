@@ -39,5 +39,5 @@ namespace MyNamespace
 
 The code should build now without getting the error.
 
-:books: References
+## :books: References
 - https://github.com/WireMock-Net/WireMock.Net/issues/990
