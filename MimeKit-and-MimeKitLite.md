@@ -16,6 +16,7 @@ The only solution for this is to apply the following changes to your project:
  <PackageReference Include="MimeKit" Version="4.1.0">
    <Aliases>MimeKitAlias</Aliases>
  </PackageReference>
+
  <PackageReference Include="WireMock.Net" Version="1.5.35" />
 ```
 
