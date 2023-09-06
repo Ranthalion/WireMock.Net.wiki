@@ -39,3 +39,4 @@
   * [[Xamarin---Could-not-load-file-or-assembly]]
   * [[Conflict-on-Microsoft.CodeAnalysis.CSharp]] 
   * [[Could not load file or assembly RestEase]]
+  * [[MimeKit and MimeKitLite]]
