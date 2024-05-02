@@ -1,4 +1,4 @@
-The following commandline arguments can be defined for [[WireMock as dotnet tool]] and [[WireMock as a standalone process]].
+The following commandline arguments can be defined for [[WireMock as dotnet tool]], [[WireMock as a standalone process]] or Docker.
 
 <br>
 
