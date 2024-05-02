@@ -5,6 +5,7 @@ The following commandline arguments can be defined for:
 
 <br>
 
+### Settings
 | Argument Name| Value Type | Default | Description |
 | - | - | - | - |
 | `--Help` | | | Show a link to this wiki-page
@@ -20,3 +21,8 @@ The following commandline arguments can be defined for:
 | `--WireMockLogger` | string | [WireMockNullLogger](https://github.com/WireMock-Net/WireMock.Net/blob/master/src/WireMock.Net/Logging/WireMockNullLogger.cs) | You can also define the value `WireMockConsoleLogger`. In that case the [WireMockConsoleLogger](https://github.com/WireMock-Net/WireMock.Net/blob/master/src/WireMock.Net/Logging/WireMockConsoleLogger.cs) is used. |
 | `--ProxyURL` | string | | [wiki-proxyandrecordsettings](https://github.com/WireMock-Net/WireMock.Net/wiki/Settings#proxyandrecordsettings) |
 | `--X509StoreName`<br>`--X509StoreLocation`<br>`--X509StoreThumbprintOrSubjectName`<br>`--X509CertificateFilePath`<br>`--X509CertificatePassword` | string<br>string<br>string<br>string<br>string || [wiki-certificatesettings](https://github.com/WireMock-Net/WireMock.Net/wiki/Settings#certificatesettings)
+
+### Proxy Settings
+| Argument Name| Value Type | Default | Description |
+| - | - | - | - |
+| `--ProxyUrl` | string | | 
