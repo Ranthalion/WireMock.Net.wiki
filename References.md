@@ -34,3 +34,4 @@
 - https://www.aschommer.de/blog/api-mocking-with-wiremocknet.html
 - https://blog.imagicle.com/imagicle-open-source-gui/
 - https://www.codeproject.com/Articles/5267354/How-WireMock-NET-Can-Help-in-Doing-Integration-Tes
+- https://blog.stackademic.com/integration-testing-in-net-api-simulate-external-api-calls-49eb21e6f8bd
