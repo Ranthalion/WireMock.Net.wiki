@@ -7,9 +7,7 @@
 - [Execute Automation #2 - Initialising WireMock.NET server with GET request Stub](https://t.co/6uwPjIr8yo)
 - [Execute Automation #3 - WireMock.NET with Multiple Headers and Stubs with different Response Types](https://t.co/DDSq1SKTKm)
 - [Execute Automation #4 - Understanding Request Matchers in WireMock.NET](https://www.youtube.com/watch?v=XrgS1ZsUKCY)
-
-
-
+- [Execute Automation #5 - Mocking Bearer Token Authentication using WireMock.NET](https://www.youtube.com/watch?v=IC1lMYuPd4Y)
 
 
 # Blog from Bas Dijkstra
