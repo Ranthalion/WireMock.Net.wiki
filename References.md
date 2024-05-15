@@ -8,7 +8,7 @@
 - [Execute Automation #3 - WireMock.NET with Multiple Headers and Stubs with different Response Types](https://t.co/DDSq1SKTKm)
 - [Execute Automation #4 - Understanding Request Matchers in WireMock.NET](https://www.youtube.com/watch?v=XrgS1ZsUKCY)
 - [Execute Automation #5 - Mocking Bearer Token Authentication using WireMock.NET](https://www.youtube.com/watch?v=IC1lMYuPd4Y)
-
+- [Execute Automation #6 - Get JSON body response from WireMock.NET](https://www.youtube.com/watch?v=fPAUqXo68e8)
 
 # Blog from Bas Dijkstra
 - [API mocking in C# with WireMock.Net](https://www.ontestautomation.com/api-mocking-in-csharp-with-wiremock-net/)
