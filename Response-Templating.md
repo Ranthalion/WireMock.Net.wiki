@@ -58,10 +58,13 @@ server
     "Response": {
         "Headers": { "Content-Type": "application/xml" },
         "BodyAsFile": "c:\\temp-wiremock\\__admin\\mappings\\_{{request.query.MyUniqueNumber}}_\\MyXmlResponse.xml",
-    	"UseTransformer": true
+    	"UseTransformer": true,
+        "UseTransformerForBodyAsFile": true
     }
 }
 ```
+
+:memo: Note that the `UseTransformerForBodyAsFile` is required to not just transform the filename itself, but also transform the content from that specified file. (#386 and #1106)
 
 ### Scriban
 For using Scriban as templating engine, just provide the type:
