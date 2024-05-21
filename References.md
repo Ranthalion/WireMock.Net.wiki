@@ -12,6 +12,7 @@
 - [Execute Automation #5 - Mocking Bearer Token Authentication using WireMock.NET](https://www.youtube.com/watch?v=IC1lMYuPd4Y)
 - [Execute Automation #6 - Get JSON body response from WireMock.NET](https://www.youtube.com/watch?v=fPAUqXo68e8)
 - [Execute Automation #7 - WireMock.NET Admin Interface to debug tests efficiently !](https://www.youtube.com/watch?v=Q5sxMG84H0w)
+- [Execute Automation #8 - Generating Static Mappings for Stubs in WireMock.NET](https://www.youtube.com/watch?v=xilAgj4NqhQ)
 
 # Blog from Bas Dijkstra
 - [API mocking in C# with WireMock.Net](https://www.ontestautomation.com/api-mocking-in-csharp-with-wiremock-net/)
