@@ -19,6 +19,7 @@
 * Unit Testing
   * [[Using WireMock in UnitTests]]
   * [[Using WireMock.Net.Testcontainers]]
+  * [[Using WireMock.Net.Aspire]]
   * [[FluentAssertions]]
 * Using WireMock
   * [[WireMock as dotnet tool]]
